@@ -32,6 +32,7 @@ namespace CapaDatos
                                        LEFT JOIN Telefonos T ON C.IdContacto = T.IdContacto
                                        WHERE C.IdUsuario = @IdUsuario
                                        GROUP BY C.IdContacto, C.Nombres, C.Apellido, C.Edad";
+                //Se agregan parametros
                 comando.Parameters.AddWithValue("@IdUsuario", IdUsuario);
                 comando.CommandType = CommandType.Text;
 

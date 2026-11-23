@@ -21,7 +21,7 @@ namespace CapaNegocio
             return objCDatos.Mostrar(IdUsuario, out mensaje);
         }
 
-        //Ahora llamo al metodo agregar y le pomgo sus respectivas reglas
+        //Ahora llamo al metodo agregar y le pongo sus respectivas reglas
         public bool Agregar(int IdUsuario, string Nombres, string Apellido, int? Edad, List<string> Numero, out string mensaje)
 
         //agregamos un if ya que el nombre para agregar es obligatorio

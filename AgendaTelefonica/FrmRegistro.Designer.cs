@@ -122,13 +122,13 @@
             // 
             // btnRegistrar
             // 
-            this.btnRegistrar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(136)))), ((int)(((byte)(129)))), ((int)(((byte)(169)))));
+            this.btnRegistrar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(53)))), ((int)(((byte)(84)))));
             this.btnRegistrar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnRegistrar.Font = new System.Drawing.Font("Cambria", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnRegistrar.ForeColor = System.Drawing.Color.White;
-            this.btnRegistrar.Location = new System.Drawing.Point(160, 622);
+            this.btnRegistrar.Location = new System.Drawing.Point(172, 622);
             this.btnRegistrar.Name = "btnRegistrar";
-            this.btnRegistrar.Size = new System.Drawing.Size(176, 33);
+            this.btnRegistrar.Size = new System.Drawing.Size(151, 44);
             this.btnRegistrar.TabIndex = 7;
             this.btnRegistrar.Text = "REGISTRAR";
             this.btnRegistrar.UseVisualStyleBackColor = false;
@@ -159,9 +159,9 @@
             // linkIniciosesion
             // 
             this.linkIniciosesion.AutoSize = true;
-            this.linkIniciosesion.BackColor = System.Drawing.Color.LightGray;
-            this.linkIniciosesion.LinkColor = System.Drawing.Color.SlateBlue;
-            this.linkIniciosesion.Location = new System.Drawing.Point(135, 669);
+            this.linkIniciosesion.BackColor = System.Drawing.Color.Transparent;
+            this.linkIniciosesion.LinkColor = System.Drawing.Color.DarkSlateBlue;
+            this.linkIniciosesion.Location = new System.Drawing.Point(135, 678);
             this.linkIniciosesion.Name = "linkIniciosesion";
             this.linkIniciosesion.Size = new System.Drawing.Size(222, 16);
             this.linkIniciosesion.TabIndex = 10;
@@ -195,7 +195,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.LightGray;
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(198)))), ((int)(((byte)(170)))), ((int)(((byte)(253)))));
             this.ClientSize = new System.Drawing.Size(499, 713);
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.lblConfirmarcontraseña);
@@ -212,9 +212,11 @@
             this.Controls.Add(this.btnRegistrar);
             this.ForeColor = System.Drawing.Color.Black;
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
+            this.MaximizeBox = false;
+            this.MinimizeBox = false;
             this.Name = "FrmRegistro";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "FrmRegistro";
-            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();

@@ -47,6 +47,7 @@
             this.btnCambiarAM = new System.Windows.Forms.Button();
             this.btnQuirarAM = new System.Windows.Forms.Button();
             this.label7 = new System.Windows.Forms.Label();
+            this.label8 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -133,9 +134,9 @@
             this.label5.ForeColor = System.Drawing.Color.White;
             this.label5.Location = new System.Drawing.Point(38, 368);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(69, 17);
+            this.label5.Size = new System.Drawing.Size(91, 17);
             this.label5.TabIndex = 9;
-            this.label5.Text = "Números:";
+            this.label5.Text = "Sus números:";
             // 
             // btnGuardarAM
             // 
@@ -188,7 +189,7 @@
             // 
             // txtNumerosAM
             // 
-            this.txtNumerosAM.Location = new System.Drawing.Point(349, 388);
+            this.txtNumerosAM.Location = new System.Drawing.Point(358, 388);
             this.txtNumerosAM.Name = "txtNumerosAM";
             this.txtNumerosAM.Size = new System.Drawing.Size(211, 25);
             this.txtNumerosAM.TabIndex = 13;
@@ -198,7 +199,7 @@
             this.btnAgregarAM.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(136)))), ((int)(((byte)(129)))), ((int)(((byte)(169)))));
             this.btnAgregarAM.Font = new System.Drawing.Font("Cambria", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnAgregarAM.ForeColor = System.Drawing.Color.White;
-            this.btnAgregarAM.Location = new System.Drawing.Point(347, 419);
+            this.btnAgregarAM.Location = new System.Drawing.Point(358, 430);
             this.btnAgregarAM.Name = "btnAgregarAM";
             this.btnAgregarAM.Size = new System.Drawing.Size(71, 27);
             this.btnAgregarAM.TabIndex = 15;
@@ -211,7 +212,7 @@
             this.btnCambiarAM.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(136)))), ((int)(((byte)(129)))), ((int)(((byte)(169)))));
             this.btnCambiarAM.Font = new System.Drawing.Font("Cambria", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCambiarAM.ForeColor = System.Drawing.Color.White;
-            this.btnCambiarAM.Location = new System.Drawing.Point(424, 419);
+            this.btnCambiarAM.Location = new System.Drawing.Point(435, 430);
             this.btnCambiarAM.Name = "btnCambiarAM";
             this.btnCambiarAM.Size = new System.Drawing.Size(75, 27);
             this.btnCambiarAM.TabIndex = 16;
@@ -224,7 +225,7 @@
             this.btnQuirarAM.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(136)))), ((int)(((byte)(129)))), ((int)(((byte)(169)))));
             this.btnQuirarAM.Font = new System.Drawing.Font("Cambria", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnQuirarAM.ForeColor = System.Drawing.Color.White;
-            this.btnQuirarAM.Location = new System.Drawing.Point(505, 419);
+            this.btnQuirarAM.Location = new System.Drawing.Point(516, 430);
             this.btnQuirarAM.Name = "btnQuirarAM";
             this.btnQuirarAM.Size = new System.Drawing.Size(73, 27);
             this.btnQuirarAM.TabIndex = 17;
@@ -236,11 +237,21 @@
             // 
             this.label7.AutoSize = true;
             this.label7.ForeColor = System.Drawing.Color.White;
-            this.label7.Location = new System.Drawing.Point(355, 368);
+            this.label7.Location = new System.Drawing.Point(355, 351);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(63, 17);
             this.label7.TabIndex = 18;
             this.label7.Text = "Número:";
+            // 
+            // label8
+            // 
+            this.label8.AutoSize = true;
+            this.label8.ForeColor = System.Drawing.Color.Gainsboro;
+            this.label8.Location = new System.Drawing.Point(354, 368);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(214, 17);
+            this.label8.TabIndex = 19;
+            this.label8.Text = "Para agregar nuevo telefono aqui";
             // 
             // FrmAgregarModifcar
             // 
@@ -248,6 +259,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(53)))), ((int)(((byte)(84)))));
             this.ClientSize = new System.Drawing.Size(659, 600);
+            this.Controls.Add(this.label8);
             this.Controls.Add(this.label7);
             this.Controls.Add(this.btnQuirarAM);
             this.Controls.Add(this.btnCambiarAM);
@@ -267,7 +279,11 @@
             this.Controls.Add(this.txtApellidoAM);
             this.Controls.Add(this.txtNombreAM);
             this.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
+            this.MaximizeBox = false;
+            this.MinimizeBox = false;
             this.Name = "FrmAgregarModifcar";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "FrmAgregarModifcar";
             this.Load += new System.EventHandler(this.FrmAgregarModifcar_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
@@ -295,5 +311,6 @@
         private System.Windows.Forms.Button btnCambiarAM;
         private System.Windows.Forms.Button btnQuirarAM;
         private System.Windows.Forms.Label label7;
+        private System.Windows.Forms.Label label8;
     }
 }

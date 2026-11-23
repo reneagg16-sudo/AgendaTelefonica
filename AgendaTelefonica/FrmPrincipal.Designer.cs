@@ -58,7 +58,7 @@
             this.dgvContactos.Name = "dgvContactos";
             this.dgvContactos.RowHeadersWidth = 51;
             this.dgvContactos.RowTemplate.Height = 24;
-            this.dgvContactos.Size = new System.Drawing.Size(721, 303);
+            this.dgvContactos.Size = new System.Drawing.Size(845, 336);
             this.dgvContactos.TabIndex = 0;
             this.dgvContactos.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvContactos_CellClick);
             this.dgvContactos.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentClick);
@@ -68,7 +68,7 @@
             this.lblContactos.AutoSize = true;
             this.lblContactos.Font = new System.Drawing.Font("Elephant", 19.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblContactos.ForeColor = System.Drawing.SystemColors.Control;
-            this.lblContactos.Location = new System.Drawing.Point(235, 27);
+            this.lblContactos.Location = new System.Drawing.Point(280, 27);
             this.lblContactos.Name = "lblContactos";
             this.lblContactos.Size = new System.Drawing.Size(319, 42);
             this.lblContactos.TabIndex = 1;
@@ -88,16 +88,16 @@
             // 
             this.txtBuscar.Location = new System.Drawing.Point(87, 190);
             this.txtBuscar.Name = "txtBuscar";
-            this.txtBuscar.Size = new System.Drawing.Size(376, 22);
+            this.txtBuscar.Size = new System.Drawing.Size(417, 22);
             this.txtBuscar.TabIndex = 3;
             // 
             // btnBuscar
             // 
             this.btnBuscar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(136)))), ((int)(((byte)(129)))), ((int)(((byte)(169)))));
             this.btnBuscar.Image = ((System.Drawing.Image)(resources.GetObject("btnBuscar.Image")));
-            this.btnBuscar.Location = new System.Drawing.Point(475, 176);
+            this.btnBuscar.Location = new System.Drawing.Point(510, 169);
             this.btnBuscar.Name = "btnBuscar";
-            this.btnBuscar.Size = new System.Drawing.Size(45, 41);
+            this.btnBuscar.Size = new System.Drawing.Size(54, 51);
             this.btnBuscar.TabIndex = 4;
             this.btnBuscar.UseVisualStyleBackColor = false;
             this.btnBuscar.Click += new System.EventHandler(this.btnBuscar_Click);
@@ -111,7 +111,7 @@
             this.btnAgregar.ForeColor = System.Drawing.Color.White;
             this.btnAgregar.Image = ((System.Drawing.Image)(resources.GetObject("btnAgregar.Image")));
             this.btnAgregar.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnAgregar.Location = new System.Drawing.Point(33, 154);
+            this.btnAgregar.Location = new System.Drawing.Point(48, 170);
             this.btnAgregar.Name = "btnAgregar";
             this.btnAgregar.Padding = new System.Windows.Forms.Padding(0, 0, 10, 0);
             this.btnAgregar.Size = new System.Drawing.Size(137, 54);
@@ -130,9 +130,9 @@
             this.btnModificar.ForeColor = System.Drawing.Color.White;
             this.btnModificar.Image = ((System.Drawing.Image)(resources.GetObject("btnModificar.Image")));
             this.btnModificar.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnModificar.Location = new System.Drawing.Point(33, 214);
+            this.btnModificar.Location = new System.Drawing.Point(48, 230);
             this.btnModificar.Name = "btnModificar";
-            this.btnModificar.Padding = new System.Windows.Forms.Padding(0, 0, 10, 0);
+            this.btnModificar.Padding = new System.Windows.Forms.Padding(0, 0, 8, 0);
             this.btnModificar.Size = new System.Drawing.Size(137, 55);
             this.btnModificar.TabIndex = 6;
             this.btnModificar.Text = "Modificar";
@@ -149,7 +149,7 @@
             this.btnEliminar.ForeColor = System.Drawing.Color.White;
             this.btnEliminar.Image = ((System.Drawing.Image)(resources.GetObject("btnEliminar.Image")));
             this.btnEliminar.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnEliminar.Location = new System.Drawing.Point(33, 332);
+            this.btnEliminar.Location = new System.Drawing.Point(48, 348);
             this.btnEliminar.Name = "btnEliminar";
             this.btnEliminar.Padding = new System.Windows.Forms.Padding(0, 0, 10, 0);
             this.btnEliminar.Size = new System.Drawing.Size(137, 54);
@@ -168,7 +168,7 @@
             this.btnMostrar.ForeColor = System.Drawing.Color.White;
             this.btnMostrar.Image = ((System.Drawing.Image)(resources.GetObject("btnMostrar.Image")));
             this.btnMostrar.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnMostrar.Location = new System.Drawing.Point(33, 275);
+            this.btnMostrar.Location = new System.Drawing.Point(48, 291);
             this.btnMostrar.Name = "btnMostrar";
             this.btnMostrar.Padding = new System.Windows.Forms.Padding(0, 0, 10, 0);
             this.btnMostrar.Size = new System.Drawing.Size(137, 51);
@@ -187,15 +187,15 @@
             this.panel1.Controls.Add(this.btnMostrar);
             this.panel1.Controls.Add(this.btnModificar);
             this.panel1.Controls.Add(this.btnEliminar);
-            this.panel1.Location = new System.Drawing.Point(767, -1);
+            this.panel1.Location = new System.Drawing.Point(895, -1);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(224, 596);
+            this.panel1.Size = new System.Drawing.Size(232, 596);
             this.panel1.TabIndex = 9;
             // 
             // pictureBox1
             // 
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(72, 47);
+            this.pictureBox1.Location = new System.Drawing.Point(85, 65);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(64, 65);
             this.pictureBox1.TabIndex = 11;
@@ -210,7 +210,7 @@
             this.btnSalir.ForeColor = System.Drawing.Color.White;
             this.btnSalir.Image = ((System.Drawing.Image)(resources.GetObject("btnSalir.Image")));
             this.btnSalir.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnSalir.Location = new System.Drawing.Point(33, 415);
+            this.btnSalir.Location = new System.Drawing.Point(48, 431);
             this.btnSalir.Name = "btnSalir";
             this.btnSalir.Padding = new System.Windows.Forms.Padding(0, 0, 10, 0);
             this.btnSalir.Size = new System.Drawing.Size(137, 54);
@@ -227,7 +227,7 @@
             this.panel2.Controls.Add(this.lblContactos);
             this.panel2.Location = new System.Drawing.Point(1, -1);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(767, 96);
+            this.panel2.Size = new System.Drawing.Size(896, 96);
             this.panel2.TabIndex = 10;
             // 
             // label3
@@ -245,9 +245,9 @@
             this.label1.Font = new System.Drawing.Font("Cambria", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.Location = new System.Drawing.Point(19, 110);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(115, 27);
+            this.label1.Size = new System.Drawing.Size(157, 27);
             this.label1.TabIndex = 11;
-            this.label1.Text = "Contactos";
+            this.label1.Text = "Tus contactos";
             // 
             // label2
             // 
@@ -263,7 +263,8 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(988, 580);
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(198)))), ((int)(((byte)(170)))), ((int)(((byte)(253)))));
+            this.ClientSize = new System.Drawing.Size(1130, 580);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.txtBuscar);
@@ -272,10 +273,12 @@
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.dgvContactos);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
+            this.MaximizeBox = false;
+            this.MinimizeBox = false;
             this.Name = "FrmPrincipal";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "FrmPrincipal";
-            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.Load += new System.EventHandler(this.FrmPrincipal_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvContactos)).EndInit();
             this.panel1.ResumeLayout(false);
