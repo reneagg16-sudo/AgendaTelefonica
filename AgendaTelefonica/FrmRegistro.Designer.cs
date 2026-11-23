@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmRegistro));
             this.lblCrearcuenta = new System.Windows.Forms.Label();
             this.lblNombre = new System.Windows.Forms.Label();
             this.lblUsuarioR = new System.Windows.Forms.Label();
@@ -93,6 +94,7 @@
             this.txtNombreR.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtNombreR.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtNombreR.Location = new System.Drawing.Point(97, 397);
+            this.txtNombreR.MaxLength = 50;
             this.txtNombreR.Name = "txtNombreR";
             this.txtNombreR.Size = new System.Drawing.Size(307, 25);
             this.txtNombreR.TabIndex = 4;
@@ -102,6 +104,7 @@
             this.txtUsuarioR.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtUsuarioR.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtUsuarioR.Location = new System.Drawing.Point(97, 459);
+            this.txtUsuarioR.MaxLength = 50;
             this.txtUsuarioR.Name = "txtUsuarioR";
             this.txtUsuarioR.Size = new System.Drawing.Size(307, 25);
             this.txtUsuarioR.TabIndex = 5;
@@ -111,6 +114,7 @@
             this.txtContraseñaR.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtContraseñaR.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtContraseñaR.Location = new System.Drawing.Point(97, 519);
+            this.txtContraseñaR.MaxLength = 100;
             this.txtContraseñaR.Name = "txtContraseñaR";
             this.txtContraseñaR.Size = new System.Drawing.Size(307, 25);
             this.txtContraseñaR.TabIndex = 6;
@@ -118,9 +122,9 @@
             // 
             // btnRegistrar
             // 
-            this.btnRegistrar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.btnRegistrar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(136)))), ((int)(((byte)(129)))), ((int)(((byte)(169)))));
             this.btnRegistrar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnRegistrar.Font = new System.Drawing.Font("Segoe UI Semibold", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRegistrar.Font = new System.Drawing.Font("Cambria", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnRegistrar.ForeColor = System.Drawing.Color.White;
             this.btnRegistrar.Location = new System.Drawing.Point(160, 622);
             this.btnRegistrar.Name = "btnRegistrar";
@@ -128,6 +132,7 @@
             this.btnRegistrar.TabIndex = 7;
             this.btnRegistrar.Text = "REGISTRAR";
             this.btnRegistrar.UseVisualStyleBackColor = false;
+            this.btnRegistrar.Click += new System.EventHandler(this.btnRegistrar_Click);
             // 
             // lblConfirmarcontraseña
             // 
@@ -145,6 +150,7 @@
             this.txtConfirmarcontraseña.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtConfirmarcontraseña.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtConfirmarcontraseña.Location = new System.Drawing.Point(97, 577);
+            this.txtConfirmarcontraseña.MaxLength = 100;
             this.txtConfirmarcontraseña.Name = "txtConfirmarcontraseña";
             this.txtConfirmarcontraseña.Size = new System.Drawing.Size(307, 25);
             this.txtConfirmarcontraseña.TabIndex = 9;
@@ -153,7 +159,8 @@
             // linkIniciosesion
             // 
             this.linkIniciosesion.AutoSize = true;
-            this.linkIniciosesion.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.linkIniciosesion.BackColor = System.Drawing.Color.LightGray;
+            this.linkIniciosesion.LinkColor = System.Drawing.Color.SlateBlue;
             this.linkIniciosesion.Location = new System.Drawing.Point(135, 669);
             this.linkIniciosesion.Name = "linkIniciosesion";
             this.linkIniciosesion.Size = new System.Drawing.Size(222, 16);
@@ -176,10 +183,10 @@
             // pictureBox1
             // 
             this.pictureBox1.BackColor = System.Drawing.Color.Transparent;
-            this.pictureBox1.Image = global::AgendaTelefonica.Properties.Resources.ImagenUsuariore;
-            this.pictureBox1.Location = new System.Drawing.Point(-51, -2);
+            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
+            this.pictureBox1.Location = new System.Drawing.Point(-14, 2);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(603, 272);
+            this.pictureBox1.Size = new System.Drawing.Size(528, 272);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox1.TabIndex = 12;
             this.pictureBox1.TabStop = false;
@@ -204,9 +211,10 @@
             this.Controls.Add(this.txtConfirmarcontraseña);
             this.Controls.Add(this.btnRegistrar);
             this.ForeColor = System.Drawing.Color.Black;
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             this.Name = "FrmRegistro";
             this.Text = "FrmRegistro";
+            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();

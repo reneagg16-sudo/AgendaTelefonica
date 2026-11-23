@@ -11,7 +11,7 @@ namespace CapaDatos
     public class CD_Conexion
     {
         //Agregamos la conexion con la BD creada de SQL Server
-        private SqlConnection Conexion = new SqlConnection("@Server=localhost\\SQLEXPRESS;Database=DB_AgendaTel; Integrated Security=true;");
+        private SqlConnection Conexion = new SqlConnection("Server=localhost\\SQLEXPRESS;Database=DB_AgendaTel; Integrated Security=true;");
 
         public SqlConnection AbrirConexion()
         {
